@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "713308000990",
+    "project_id": "d-celup",
+    "storage_bucket": "d-celup.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:713308000990:android:80e23d1ce80133e32ae84f",
+        "android_client_info": {
+          "package_name": "com.example.dcelup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtTDJPABeyfq_hoFuNmDm2VLfLyYJ4Wy4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

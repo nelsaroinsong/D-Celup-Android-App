@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="6dp"
+    android:orientation="horizontal">
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:fontFamily="@font/dm_sans_regular"
+        android:text="Diskon"
+        android:textColor="#6F6F6F"
+        android:textSize="16sp" />
+    <TextView
+        android:id="@+id/tvSummaryDiscountValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/dm_sans_regular"
+        android:text="- Rp 5.300"
+        android:textColor="#8A8A8A"
+        android:textSize="16sp" />
+</LinearLayout>

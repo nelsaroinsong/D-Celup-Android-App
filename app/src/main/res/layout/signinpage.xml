@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#D9102A">
+
+    <ImageView
+        android:id="@+id/signInLogo"
+        android:layout_width="190dp"
+        android:layout_height="190dp"
+        android:adjustViewBounds="true"
+        android:src="@drawable/dcelup_logo"
+        app:layout_constraintBottom_toTopOf="@id/signInCard"
+        android:layout_marginBottom="18dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <LinearLayout
+        android:id="@+id/signInCard"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:background="@drawable/bg_auth_card"
+        android:orientation="vertical"
+        android:paddingHorizontal="14dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="14dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.60">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/playfair_display_regular"
+            android:gravity="center"
+            android:text="Hai Celuper’s"
+            android:textColor="#1A1A1A"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/dm_sans_regular"
+            android:gravity="center"
+            android:text="login untuk membeli ayam kami!"
+            android:textColor="#8D8D8D"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="@font/dm_sans_regular"
+            android:text="Email"
+            android:textColor="#8E8E8E"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etSigninEmail"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_profile_setting_row"
+            android:fontFamily="@font/dm_sans_regular"
+            android:hint="nama@dcelup.com"
+            android:inputType="textEmailAddress"
+            android:paddingHorizontal="14dp"
+            android:textColor="#1F1F1F"
+            android:textColorHint="#A9A9A9"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:fontFamily="@font/dm_sans_regular"
+            android:text="Kata Sandi"
+            android:textColor="#8E8E8E"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etSigninPassword"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_profile_setting_row"
+            android:fontFamily="@font/dm_sans_regular"
+            android:hint="********"
+            android:inputType="textPassword"
+            android:paddingHorizontal="14dp"
+            android:textColor="#1F1F1F"
+            android:textColorHint="#A9A9A9"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/btnLupaPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:clickable="true"
+            android:fontFamily="@font/dm_sans_regular"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="Lupa kata sandi?"
+            android:textColor="#D97E63"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/btnMasuk"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_add_button"
+            android:fontFamily="@font/dm_sans_regular"
+            android:gravity="center"
+            android:text="Masuk"
+            android:textColor="#FFFFFF"
+            android:textSize="30px"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="#DCDCDC" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="8dp"
+                android:fontFamily="@font/dm_sans_regular"
+                android:text="belum punya akun?"
+                android:textColor="#ADADAD"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/btnBuatAkun"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/dm_sans_regular"
+                android:text="buat akun"
+                android:textColor="#1F1F1F"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="#DCDCDC" />
+        </LinearLayout>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

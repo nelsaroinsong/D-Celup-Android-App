@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F3F3">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="12dp"
+        app:layout_constraintBottom_toTopOf="@id/orderDetailBottomActions"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView
+                    android:id="@+id/btnBackOrderDetail"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:background="@drawable/bg_circle_soft"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_chevron_left" />
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/playfair_display_regular"
+                    android:gravity="center"
+                    android:text="Pesanan Saya"
+                    android:textColor="#1A1A1A"
+                    android:textSize="32px" />
+                <View android:layout_width="32dp" android:layout_height="32dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_promo"
+                android:orientation="vertical"
+                android:padding="14dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/dm_sans_regular" android:text="PESANAN AKTIF" android:textColor="#FFFFFF" android:textSize="11sp" />
+                        <TextView android:id="@+id/tvDetailOrderCode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/dm_sans_regular" android:text="Order #DCLP-220426-071" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" />
+                    </LinearLayout>
+                    <TextView android:layout_width="92dp" android:layout_height="30dp" android:background="@drawable/bg_chip" android:fontFamily="@font/dm_sans_regular" android:gravity="center" android:text="Siap Diambil" android:textColor="#1A1A1A" android:textSize="11sp" android:textStyle="bold" />
+                </LinearLayout>
+                <TextView android:id="@+id/tvDetailEstimate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:fontFamily="@font/dm_sans_regular" android:text="Estimasi siap diambil 12 menit lagi" android:textColor="#FFFFFF" android:textSize="12sp"/>
+                <ProgressBar style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="6dp" android:layout_marginTop="10dp" android:max="100" android:progress="72" android:progressBackgroundTint="#E94A5D" android:progressTint="#FFFFFF" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_profile_section"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/dm_sans_regular" android:text="TRACKING PESANAN" android:textColor="#D9102A" android:textSize="12sp" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:gravity="top" android:orientation="horizontal">
+                    <View android:layout_width="18dp" android:layout_height="18dp" android:background="@drawable/bg_status_dot_done" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="10dp" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/dm_sans_regular" android:text="Pesanan diterima outlet" android:textColor="#1F1F1F" android:textSize="14sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/dm_sans_regular" android:text="Dapur mulai menyiapkan menu kamu." android:textColor="#9A9A9A" android:textSize="12sp" />
+                    </LinearLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="14:06" android:textColor="#B0B0B0" android:textSize="11sp" />
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="10dp" android:background="#ECECEC" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="top" android:orientation="horizontal">
+                    <View android:layout_width="18dp" android:layout_height="18dp" android:background="@drawable/bg_status_dot_done" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="10dp" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/dm_sans_regular" android:text="Pesanan sedang dimasak" android:textColor="#1F1F1F" android:textSize="14sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/dm_sans_regular" android:text="Ayam dan saus celup sedang diproses." android:textColor="#9A9A9A" android:textSize="12sp" />
+                    </LinearLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="14:12" android:textColor="#B0B0B0" android:textSize="11sp" />
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="10dp" android:background="#ECECEC" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="top" android:orientation="horizontal">
+                    <View android:layout_width="18dp" android:layout_height="18dp" android:background="@drawable/bg_status_dot_active" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="10dp" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/dm_sans_regular" android:text="Pesanan siap diambil" android:textColor="#1F1F1F" android:textSize="14sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/dm_sans_regular" android:text="Silakan ambil pesanan di kasir D'Celup." android:textColor="#9A9A9A" android:textSize="12sp" />
+                    </LinearLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="14:21" android:textColor="#B0B0B0" android:textSize="11sp" />
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="10dp" android:background="#ECECEC" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="top" android:orientation="horizontal">
+                    <View android:layout_width="18dp" android:layout_height="18dp" android:background="@drawable/bg_status_dot_pending" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="10dp" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/dm_sans_regular" android:text="Pesanan sudah diambil" android:textColor="#1F1F1F" android:textSize="14sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/dm_sans_regular" android:text="Pesanan telah diterima di outlet." android:textColor="#9A9A9A" android:textSize="12sp" />
+                    </LinearLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-" android:textColor="#B0B0B0" android:textSize="11sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="@drawable/bg_profile_section" android:orientation="vertical" android:padding="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DETAIL ITEM" android:textColor="#D9102A" android:textSize="12sp" />
+                <LinearLayout
+                    android:id="@+id/layoutDetailItems"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="vertical" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_profile_section"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LOKASI PENGAMBILAN"
+                    android:textColor="#D9102A"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="D'Celup Chicken Crispy - Outlet Utama"
+                    android:textColor="#1F1F1F"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Jl. Politeknik, Buha, Kec. Mapanget, Kota Manado"
+                    android:textColor="#8E8E8E"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="@drawable/bg_profile_section" android:orientation="vertical" android:padding="14dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RINGKASAN PEMBAYARAN" android:textColor="#D9102A" android:textSize="12sp" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Subtotal" android:textColor="#6F6F6F" android:textSize="15sp" />
+                    <TextView android:id="@+id/tvDetailSubtotalValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rp 49.000" android:textColor="#6F6F6F" android:textSize="15sp" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Biaya Pengemasan" android:textColor="#6F6F6F" android:textSize="15sp" />
+                    <TextView android:id="@+id/tvDetailPackagingValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rp 2.000" android:textColor="#6F6F6F" android:textSize="15sp" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Biaya Admin" android:textColor="#6F6F6F" android:textSize="15sp" />
+                    <TextView android:id="@+id/tvDetailAdminValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rp 4.000" android:textColor="#6F6F6F" android:textSize="15sp" />
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="10dp" android:background="#E1E1E1" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Total" android:textColor="#1F1F1F" android:textSize="17sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvDetailTotalValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rp 55.000" android:textColor="#1F1F1F" android:textSize="17sp" android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/orderDetailBottomActions"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginBottom="14dp"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+        <TextView
+            android:id="@+id/btnHubungiOutlet"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_search"
+            android:fontFamily="@font/dm_sans_regular"
+            android:gravity="center"
+            android:text="Hubungi Outlet"
+            android:textColor="#1F1F1F"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rowPayWallet"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingVertical="6dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/dm_sans_regular"
+            android:text="E-Wallet"
+            android:textColor="#1F1F1F"
+            android:textSize="30px"
+            android:textStyle="bold" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/dm_sans_regular"
+            android:text="OVO, DANA, GoPay"
+            android:textColor="#A1A1A1"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/dotPayWallet"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:background="@drawable/bg_radio_unselected_gray" />
+</LinearLayout>

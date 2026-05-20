@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp"
+    android:background="@drawable/bg_profile_section"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/dm_sans_regular"
+        android:text="METODE PEMBAYARAN"
+        android:textColor="#D9102A"
+        android:textSize="12sp" />
+
+    <include layout="@layout/row_payment_cash" />
+    <include layout="@layout/row_payment_transfer" />
+    <include layout="@layout/row_payment_wallet" />
+</LinearLayout>
